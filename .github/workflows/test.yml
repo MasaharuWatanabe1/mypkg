@@ -1,4 +1,4 @@
-name: test
+ bash test.bashname: test
 on: push
 jobs:
   test:
